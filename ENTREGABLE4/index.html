@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Mi Primer Sitio Web</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <header>
+            <h1>Mi Primer Sitio Web</h1>
+            <h2>Bienvenido a mi página personal</h2>
+        </header>
+
+        <section id="biografia">
+            <h3>Sobre mí</h3>
+            <p>Hola, mi nombre es [Tu Nombre]. Soy estudiante de informática y
+                me apasiona el desarrollo web.</p>
+            <img src="IMAGEN.jpg" alt="Mi foto personal" width="200">
+            <p>Sígueme en mis redes:</p>
+            <a href="https://github.com/usuario" target="_blank">GitHub</a> |
+            <a href="https://instagram.com/usuario"
+                target="_blank">Instagram</a>
+        </section>
+
+        <section id="intereses">
+            <h3>Mis Hobbies</h3>
+            <ul>
+                <li>Programar</li>
+                <li>Jugar videojuegos</li>
+                <li>Leer tecnología</li>
+            </ul>
+
+            <h3>Tareas Prioritarias</h3>
+            <ol>
+                <li>Finalizar este laboratorio</li>
+                <li>Estudiar JavaScript</li>
+                <li>Subir proyecto a GitHub</li>
+            </ol>
+        </section>
+
+        <section id="horario">
+            <h3>Mi Horario Semanal</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Día</th>
+                        <th>Actividad</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Lunes</td><td>Clases de programación</td></tr>
+                    <tr><td>Martes</td><td>Prácticas en laboratorio</td></tr>
+                    <tr><td>Miércoles</td><td>Lectura y estudio</td></tr>
+                    <tr><td>Jueves</td><td>Deporte</td></tr>
+                    <tr><td>Viernes</td><td>Descanso</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="contacto">
+            <h3>Formulario de Contacto</h3>
+            <form id="formContacto">
+                <label>Nombre:</label>
+                <input type="text" id="nombre" required><br>
+
+                <label>Motivo de contacto:</label>
+                <input type="text" id="motivo" required><br>
+
+                <label>Correo electrónico:</label>
+                <input type="email" id="correo" required><br>
+
+                <button type="submit">Enviar</button>
+            </form>
+            <p id="mensaje"></p>
+        </section>
+
+        <script src="script.js"></script>
+    </body>
+</html>
